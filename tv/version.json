@@ -1,5 +1,7 @@
 {
-  "version": "0.9.9",
+  "version": "1.0.0",
   "socle": 1,
-  "notes": ["Essai de connexion"]
+  "notes": [
+    "Première version"
+  ]
 }

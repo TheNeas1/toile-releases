@@ -24,6 +24,6 @@
     "owner": "Toile",
     "overview": "Le design de Toile pour le client web.",
     "description": "Menu en haut, grand bandeau d’accueil, fiches, bibliothèques, lecteur et tableau de bord. Pour Jellyfin 10.11.",
-    "imageUrl": "https://raw.githubusercontent.com/TheNeas1/toile-releases/main/logo.png"
+    "imageUrl": "https://raw.githubusercontent.com/TheNeas1/toile-releases/main/extension.png"
   }
 ]

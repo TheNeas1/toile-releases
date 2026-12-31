@@ -4,7 +4,7 @@
     "versions": [
       {
         "version": "1.0.1.0",
-        "changelog": "« Marquer comme lu » : fini les épisodes inversés, tout se met à jour sur chaque écran",
+        "changelog": "Correction du bouton Marquer comme lu sur les séries et les saisons",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://github.com/TheNeas1/toile-releases/releases/download/web-1.0.1/Toile-web-1.0.1.0.zip",
         "checksum": "2059c9ceabe26bd8a8dd49530aa7778e",
@@ -21,9 +21,9 @@
     ],
     "name": "Toile",
     "category": "General",
-    "owner": "Toile",
+    "owner": "TheNeas1",
     "overview": "Le design de Toile pour le client web.",
-    "description": "Menu en haut, grand bandeau d’accueil, fiches, bibliothèques, lecteur et tableau de bord. Pour Jellyfin 10.11.",
+    "description": "Menu en haut, grand bandeau d'accueil, fiches, bibliothèques, lecteur et tableau de bord.",
     "imageUrl": "https://raw.githubusercontent.com/TheNeas1/toile-releases/main/extension.png"
   }
 ]

@@ -3,6 +3,14 @@
     "guid": "6b7a6f0e-3c1d-4f5b-9a52-70e1a5c0d11e",
     "versions": [
       {
+        "version": "1.0.2.0",
+        "changelog": "Nouvelle image de l'extension dans Jellyfin",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/TheNeas1/toile-releases/releases/download/web-1.0.2/Toile-web-1.0.2.0.zip",
+        "checksum": "1db20dd65a753c2577a12eb3c9d588da",
+        "timestamp": "2026-12-31T08:40:26Z"
+      },
+      {
         "version": "1.0.1.0",
         "changelog": "Correction du bouton Marquer comme lu sur les séries et les saisons",
         "targetAbi": "10.11.0.0",

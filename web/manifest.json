@@ -3,6 +3,14 @@
     "guid": "6b7a6f0e-3c1d-4f5b-9a52-70e1a5c0d11e",
     "versions": [
       {
+        "version": "1.1.0.0",
+        "changelog": "Une seule rangée Continuer à regarder sur l'accueil, une croix pour en retirer un titre, et correction des épisodes impossibles à marquer comme lus",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/TheNeas1/toile-releases/releases/download/web-1.1.0/Toile-web-1.1.0.0.zip",
+        "checksum": "a33949330737a3b33f32f51421f3fe0c",
+        "timestamp": "2026-12-31T10:26:31Z"
+      },
+      {
         "version": "1.0.2.0",
         "changelog": "Nouvelle image de l'extension dans Jellyfin",
         "targetAbi": "10.11.0.0",

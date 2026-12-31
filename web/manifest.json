@@ -3,6 +3,14 @@
     "guid": "6b7a6f0e-3c1d-4f5b-9a52-70e1a5c0d11e",
     "versions": [
       {
+        "version": "1.2.0.0",
+        "changelog": "Nouvel écran de choix du profil, et une seule barre dans les bibliothèques avec leur vrai nom",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/TheNeas1/toile-releases/releases/download/web-1.2.0/Toile-web-1.2.0.0.zip",
+        "checksum": "ba9e9d8a410672e2508bdd4f756cbc1e",
+        "timestamp": "2026-12-31T12:55:26Z"
+      },
+      {
         "version": "1.1.0.0",
         "changelog": "Une seule rangée Continuer à regarder sur l'accueil, une croix pour en retirer un titre, et correction des épisodes impossibles à marquer comme lus",
         "targetAbi": "10.11.0.0",
